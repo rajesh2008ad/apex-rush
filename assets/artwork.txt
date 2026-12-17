@@ -1,0 +1,26 @@
+Built-in image generation tool • assets/tokyo.webp
+
+Use case: stylized-concept
+Asset type: Wide landscape 16:9 full bleed key art background for an ORIGINAL premium arcade street racing video game main menu, no text or graphics.
+Primary request: A single stunning glossy sunflower YELLOW customized Japanese twin turbo wide-body sports coupe, big muscular squared off fenders, sharp luminous white LED headlights, dark tinted windows, large dark alloy spinning rims, low black front splitter, black mirrors, high black rear racing wing, no badges, driving FAST at night along an elevated expressway in Tokyo after rain. Low dramatic front three-quarter view showing the front fascia and its long visible side, the nose points toward the LEFT and toward camera. Beautiful very detailed car is tack sharp.
+Composition/framing: Very important asymmetrical layout. Car is entirely within the RIGHT 62 percent of image, center of car at x=70%, y=60%, nose starts at 39% width and rear ends near right edge. Leave dark negative space on left 36% for a menu overlay, continuous scene, no divides. Show foreground streaked wet highway beneath car with long gold and white reflected lights. Behind car on right and center, cinematic glittering Tokyo skyline with a prominent glowing red-orange lattice Tokyo Tower soaring up against a moody rich ultramarine blue twilight sky with layers of luminous clouds. Distant neon billboards, glowing windows, high rise silhouettes in blue haze, streaks of vivid horizontal red and pink tail-light trails rushing past behind car, white guard rails, huge sense of speed. Darker buildings and blurred light trails on far left.
+Style: ultra polished cinematic AAA racing game cover illustration, photoreal CGI with slight painterly graphic stylization, sophisticated reflections on chrome and glass and yellow paint, cool teal shadows and hot luminous highlights, high contrast, intense glossy color, lens bloom, fine details.
+Avoid: lettering, text, brand logos, emblems, watermarks, HUD, interface, borders, other nearby cars, people, cropping off the car. 2048x1152.
+
+Built-in image generation tool • assets/architecture.webp
+
+Use case: photorealistic-natural
+Asset type: 2048x2048 square game texture atlas for 3D buildings, four photographic façade textures arranged exactly in a 2x2 grid. Borderless full bleed touching each other, no space between them. Each square quadrant is one different architectural material. Flat straight-on rectified orthographic architectural photographs of cropped expanses of building windows, beautifully realistic and sharp, repeating grid, zero perspective. All walls perfectly straight with no corners visible. Fill each quadrant exactly from edge to edge. No sky, no ground, no street, no roofs, no writing or signs, no people.
+Top left: a NIGHT TIME dark navy glass skyscraper office facade glowing windows lit in a random pattern of white gold and cyan from within, dark unlit areas, blinds partly lowered on some windows, about 10 storeys tall.
+Top right: DAYTIME luxury blue reflective curtain wall office skyscraper windows reflecting clouds, metallic window frames and blue glass, about 9 storeys.
+Bottom left: Paris Haussmann limestone apartment facade with elegant black wrought iron balcony railings, tall French windows, cream and white, some plants, 5 storeys. No roof.
+Bottom right: Miami luxury modernist white apartment tower facade, long white horizontal balconies and dark teal floor to ceiling glass doors, about 7 storeys.
+Constraints: no framing or margins, no skew, NO text, edge-to-edge perfect squares touching at the center cross. Every quadrant must look like a real photograph of building materials with straight flat lines.
+
+Built-in image generation tool • assets/foliage.webp
+
+Use case: photorealistic-natural
+Asset type: transparent texture atlas for realistic 3D game vegetation. Square image divided into TWO equal horizontal halves, no lines, two isolated objects, transparent alpha cutouts. Each object fitted horizontally and centered within its own half, as LARGE as possible with the edges completely visible. Beautiful high resolution photorealistic botanical scanning, top down, neutral outdoor diffused lighting, all details sharply in focus, lush greens.
+TOP HALF: a single entire green coconut palm frond pointing RIGHT, photographed from directly above, perfectly straight horizontal central stem from left to right, very many slim long thin tapered individual palm leaflets fanning out evenly on both sides of the spine, yellow green highlights and dark green shadows.
+BOTTOM HALF: a single dense leafy branch of a green deciduous linden tree, roughly oval mass, sprays of lots of small individual fresh green leaves attached to thin woody branching twigs, isolated cutout branch spreads from left to right. Lush dense foliage with a few gaps.
+No shadows on background, no backdrop, no outlines, no letters, no other objects. No parts of either object cut off. Both pointing horizontally left to right. Genuine transparent background.

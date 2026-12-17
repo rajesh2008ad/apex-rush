@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#080e17">
+  <title>Apex Rush — World Circuit</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/tokyo.webp" as="image">
+</head>
+<body>
+  <div id="poster"></div>
+  <canvas id="view"></canvas>
+  <main id="menu"></main>
+  <section id="hud" hidden>
+    <div class="race-info"><div><small>Position</small><b id="position"></b></div><div><small>Lap</small><b id="lap"></b></div></div>
+    <div id="timer"></div>
+    <div class="top-tools"><span id="weather"></span><button class="square" aria-label="Pause" id="pause"></button></div>
+    <canvas id="map" width="450" height="320"></canvas>
+    <div class="gauge"><span id="gear"></span><strong id="speed"></strong><i>KM/H</i><div class="boost"><div id="charge"></div></div><small id="nitro">Nitro</small></div>
+    <div id="alert"></div>
+    <div id="count"></div>
+    <div id="guide">↑ Accelerate &nbsp; ↓ Brake &nbsp; ← → Steer &nbsp; Space Nitro &nbsp; Esc Pause</div>
+    <div id="touch"></div>
+  </section>
+  <dialog id="modal"></dialog>
+  <div id="loading" role="status" hidden>Loading textures…</div>
+  <script src="vendor/three.min.js"></script>
+  <script src="src/data.js"></script>
+  <script src="assets/maps.js"></script>
+  <script src="src/reflections.js"></script>
+  <script src="src/car.js"></script>
+  <script src="src/surfaces.js"></script>
+  <script src="src/world.js"></script>
+  <script src="src/game.js"></script>
+  <script src="src/ui.js"></script>
+</body>
+</html>

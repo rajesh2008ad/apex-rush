@@ -1,0 +1,18 @@
+Scanned asphalt and environment maps from Poly Haven, CC0
+https://polyhaven.com/license
+
+Asphalt 02 — diffuse and OpenGL normal maps
+https://polyhaven.com/a/asphalt_02
+
+Sky panoramas
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/overcast_soil_puresky
+https://polyhaven.com/a/qwantani_dusk_2_puresky
+https://polyhaven.com/a/qwantani_sunset_puresky
+
+Environment lighting
+https://polyhaven.com/a/shanghai_bund
+https://polyhaven.com/a/modern_buildings_2
+https://polyhaven.com/a/studio_small_09
+
+Panoramas were tone-mapped and compressed for WebGL. Source assets were converted to WebP and bundled for offline use.
